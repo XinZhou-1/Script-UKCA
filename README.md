@@ -1,0 +1,3 @@
+- processdata.sh is used first to take the zonal mean of the monthly mean UKCA output on JASMIN HT-MOC so that your data size is minimized.
+- use fix-timeandpresuredimention.py to correct the time and pressure level of the monthly mean data.
+- then you can plot n2o or ozone using the plot-n2o.py or plot-ozone.py
